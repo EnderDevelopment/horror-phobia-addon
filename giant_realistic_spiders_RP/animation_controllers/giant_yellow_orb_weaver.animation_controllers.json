@@ -1,0 +1,14 @@
+{
+  "format_version": "1.8.0",
+  "animation_controllers": {
+    "controller.animation.giantspider.orb_weaver": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": ["walk"],
+          "blend_transition": 0.2
+        }
+      }
+    }
+  }
+}

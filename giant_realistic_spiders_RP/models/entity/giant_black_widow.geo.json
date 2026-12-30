@@ -1,0 +1,59 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.giantspider.black_widow",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [0, 1, 0]
+      },
+      "bones": [
+        { "name": "root", "pivot": [0, 0, 0] },
+        { "name": "body", "parent": "root", "pivot": [0, 1.5, 0] },
+        {
+          "name": "cephalothorax",
+          "parent": "body",
+          "pivot": [0, 1.5, 3],
+          "cubes": [
+            { "origin": [-1.5, 0.5, 1], "size": [3, 2, 3], "uv": [0, 0] }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "cephalothorax",
+          "pivot": [0, 1.5, 4],
+          "cubes": [
+            { "origin": [-1, 0.5, 4], "size": [2, 1.5, 1.5], "uv": [0, 5] }
+          ]
+        },
+        {
+          "name": "abdomen",
+          "parent": "body",
+          "pivot": [0, 1.5, -1],
+          "cubes": [
+            { "origin": [-2.5, 0, -7], "size": [5, 4, 6], "uv": [16, 0] }
+          ]
+        },
+        { "name": "leg_f_l_a", "parent": "body", "pivot": [1.5, 1.5, 3], "cubes": [ { "origin": [1.5, 1.5, 3], "size": [7, 0.6, 0.6], "pivot_offset": [-7, 0, 0], "uv": [0, 26] } ] },
+        { "name": "leg_f_l_b", "parent": "leg_f_l_a", "pivot": [-5.5, 1.5, 3], "cubes": [ { "origin": [-11, 0.4, 3], "size": [5.5, 0.5, 0.5], "pivot_offset": [-5.5, 0, 0], "uv": [0, 28] } ] },
+        { "name": "leg_f_r_a", "parent": "body", "pivot": [-1.5, 1.5, 3], "cubes": [ { "origin": [-8.5, 1.5, 3], "size": [7, 0.6, 0.6], "pivot_offset": [7, 0, 0], "uv": [0, 26] } ] },
+        { "name": "leg_f_r_b", "parent": "leg_f_r_a", "pivot": [5.5, 1.5, 3], "cubes": [ { "origin": [5.5, 0.4, 3], "size": [5.5, 0.5, 0.5], "pivot_offset": [5.5, 0, 0], "uv": [0, 28] } ] },
+        { "name": "leg_m1_l_a", "parent": "body", "pivot": [1.5, 1.5, 1.5], "cubes": [ { "origin": [1.5, 1.5, 1.5], "size": [7.5, 0.6, 0.6], "pivot_offset": [-7.5, 0, 0], "uv": [0, 30] } ] },
+        { "name": "leg_m1_l_b", "parent": "leg_m1_l_a", "pivot": [-6, 1.5, 1.5], "cubes": [ { "origin": [-11.5, 0.4, 1.5], "size": [5.5, 0.5, 0.5], "pivot_offset": [-5.5, 0, 0], "uv": [0, 32] } ] },
+        { "name": "leg_m1_r_a", "parent": "body", "pivot": [-1.5, 1.5, 1.5], "cubes": [ { "origin": [-9, 1.5, 1.5], "size": [7.5, 0.6, 0.6], "pivot_offset": [7.5, 0, 0], "uv": [0, 30] } ] },
+        { "name": "leg_m1_r_b", "parent": "leg_m1_r_a", "pivot": [6, 1.5, 1.5], "cubes": [ { "origin": [6, 0.4, 1.5], "size": [5.5, 0.5, 0.5], "pivot_offset": [5.5, 0, 0], "uv": [0, 32] } ] },
+        { "name": "leg_m2_l_a", "parent": "body", "pivot": [1.5, 1.5, 0], "cubes": [ { "origin": [1.5, 1.5, 0], "size": [7, 0.6, 0.6], "pivot_offset": [-7, 0, 0], "uv": [0, 34] } ] },
+        { "name": "leg_m2_l_b", "parent": "leg_m2_l_a", "pivot": [-5.5, 1.5, 0], "cubes": [ { "origin": [-11, 0.4, 0], "size": [5.5, 0.5, 0.5], "pivot_offset": [-5.5, 0, 0], "uv": [0, 36] } ] },
+        { "name": "leg_m2_r_a", "parent": "body", "pivot": [-1.5, 1.5, 0], "cubes": [ { "origin": [-8.5, 1.5, 0], "size": [7, 0.6, 0.6], "pivot_offset": [7, 0, 0], "uv": [0, 34] } ] },
+        { "name": "leg_m2_r_b", "parent": "leg_m2_r_a", "pivot": [5.5, 1.5, 0], "cubes": [ { "origin": [5.5, 0.4, 0], "size": [5.5, 0.5, 0.5], "pivot_offset": [5.5, 0, 0], "uv": [0, 36] } ] },
+        { "name": "leg_b_l_a", "parent": "body", "pivot": [1.5, 1.5, -1.5], "cubes": [ { "origin": [1.5, 1.5, -1.5], "size": [6.5, 0.6, 0.6], "pivot_offset": [-6.5, 0, 0], "uv": [0, 38] } ] },
+        { "name": "leg_b_l_b", "parent": "leg_b_l_a", "pivot": [-5, 1.5, -1.5], "cubes": [ { "origin": [-10, 0.4, -1.5], "size": [5, 0.5, 0.5], "pivot_offset": [-5, 0, 0], "uv": [0, 40] } ] },
+        { "name": "leg_b_r_a", "parent": "body", "pivot": [-1.5, 1.5, -1.5], "cubes": [ { "origin": [-8, 1.5, -1.5], "size": [6.5, 0.6, 0.6], "pivot_offset": [6.5, 0, 0], "uv": [0, 38] } ] },
+        { "name": "leg_b_r_b", "parent": "leg_b_r_a", "pivot": [5, 1.5, -1.5], "cubes": [ { "origin": [5, 0.4, -1.5], "size": [5, 0.5, 0.5], "pivot_offset": [5, 0, 0], "uv": [0, 40] } ] }
+      ]
+    }
+  ]
+}

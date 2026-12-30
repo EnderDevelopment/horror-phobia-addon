@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "giantspider:giant_black_widow",
+      "materials": {
+        "default": "spider"
+      },
+      "textures": {
+        "default": "textures/entity/giantspider/black_widow"
+      },
+      "geometry": {
+        "default": "geometry.giantspider.black_widow"
+      },
+      "animations": {
+        "walk": "animation.giantspider.black_widow.walk",
+        "idle": "animation.giantspider.black_widow.idle",
+        "red_hourglass_leap": "animation.giantspider.black_widow.leap",
+        "controller": "controller.animation.giantspider.black_widow"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#101010",
+        "overlay_color": "#b3121a"
+      }
+    }
+  }
+}

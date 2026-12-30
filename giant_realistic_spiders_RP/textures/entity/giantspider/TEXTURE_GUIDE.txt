@@ -1,0 +1,32 @@
+Giant Realistic Spiders - 64x64 UV Texture Guide
+
+Each spider uses a single 64x64 PNG texture. Add the PNG files here
+(textures/entity/giantspider/):
+
+  orb_weaver.png   - Giant Yellow Orb-Weaver (yellow body, dark leg bands)
+  black_widow.png  - Giant Black Widow (glossy black, red hourglass on abdomen)
+  wolf_spider.png  - Giant Wolf Spider (brown/grey, striped abdomen)
+
+UV MAP LAYOUT (same for all three spiders, per geo file):
+
+  [0, 0]   cephalothorax  3x2x3 box  (top/side/bottom faces)
+  [0, 5]   head            2x1.5x1.5 box
+  [16, 0]  abdomen         5x4x6 box  - paint the hourglass / stripes on the
+                                        top face of this box
+  [0, 26]  front leg segment A   (7x0.6 strip)
+  [0, 28]  front leg segment B   (5.5x0.5 strip)
+  [0, 30]  mid leg 1 segment A   (7.5x0.6 strip)
+  [0, 32]  mid leg 1 segment B   (5.5x0.5 strip)
+  [0, 34]  mid leg 2 segment A   (7x0.6 strip)
+  [0, 36]  mid leg 2 segment B   (5.5x0.5 strip)
+  [0, 38]  back leg segment A    (6.5x0.6 strip)
+  [0, 40]  back leg segment B    (5x0.5 strip)
+
+Paint the strips in your editor's box-unwrap layout: for a cube at uv [x, y]
+with size (w, h, d) the standard Bedrock layout is
+  top:    [x+d, y]        size d x h
+  bottom: [x+d+w, y]      size d x h
+  right:  [x, y+d]        size d x h
+  front:  [x+d, y+d]      size w x h
+  left:   [x+d+w, y+d]    size d x h
+  back:   [x+d+w+d, y+d]  size w x h

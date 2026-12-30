@@ -1,0 +1,85 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.giantspider.black_widow.walk": {
+      "loop": true,
+      "bones": {
+        "leg_f_l_a": { "rotation": ["math.cos(query.anim_time * 44.0) * 24.0", "math.cos(query.anim_time * 44.0) * 16.0", 0] },
+        "leg_f_l_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0)) * -42.0", 0, 0] },
+        "leg_f_r_a": { "rotation": ["math.cos(query.anim_time * 44.0 + 180) * 24.0", "math.cos(query.anim_time * 44.0 + 180) * 16.0", 0] },
+        "leg_f_r_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0 + 180)) * -42.0", 0, 0] },
+        "leg_m1_l_a": { "rotation": ["math.cos(query.anim_time * 44.0 + 180) * 24.0", 0, "math.cos(query.anim_time * 44.0) * 12.0"] },
+        "leg_m1_l_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0 + 180)) * -42.0", 0, 0] },
+        "leg_m1_r_a": { "rotation": ["math.cos(query.anim_time * 44.0) * 24.0", 0, "math.cos(query.anim_time * 44.0 + 180) * 12.0"] },
+        "leg_m1_r_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0)) * -42.0", 0, 0] },
+        "leg_m2_l_a": { "rotation": ["math.cos(query.anim_time * 44.0 + 180) * 24.0", 0, "math.cos(query.anim_time * 44.0) * 12.0"] },
+        "leg_m2_l_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0 + 180)) * -42.0", 0, 0] },
+        "leg_m2_r_a": { "rotation": ["math.cos(query.anim_time * 44.0) * 24.0", 0, "math.cos(query.anim_time * 44.0 + 180) * 12.0"] },
+        "leg_m2_r_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0)) * -42.0", 0, 0] },
+        "leg_b_l_a": { "rotation": ["math.cos(query.anim_time * 44.0) * 22.0", 0, "math.cos(query.anim_time * 44.0) * 14.0"] },
+        "leg_b_l_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0)) * -42.0", 0, 0] },
+        "leg_b_r_a": { "rotation": ["math.cos(query.anim_time * 44.0 + 180) * 22.0", 0, "math.cos(query.anim_time * 44.0 + 180) * 14.0"] },
+        "leg_b_r_b": { "rotation": ["math.abs(math.cos(query.anim_time * 44.0 + 180)) * -42.0", 0, 0] },
+        "abdomen": { "rotation": [0, 0, "math.cos(query.anim_time * 22.0) * 3.0"] }
+      }
+    },
+    "animation.giantspider.black_widow.idle": {
+      "loop": true,
+      "bones": {
+        "leg_f_l_a": { "rotation": [0, 0, "math.cos(query.life_time * 100) * 2.0"] },
+        "leg_f_r_a": { "rotation": [0, 0, "math.cos(query.life_time * 100) * 2.0"] },
+        "leg_m1_l_a": { "rotation": [0, 0, "math.cos(query.life_time * 100 + 90) * 2.0"] },
+        "leg_m1_r_a": { "rotation": [0, 0, "math.cos(query.life_time * 100 + 90) * 2.0"] },
+        "leg_m2_l_a": { "rotation": [0, 0, "math.cos(query.life_time * 100) * 2.0"] },
+        "leg_m2_r_a": { "rotation": [0, 0, "math.cos(query.life_time * 100) * 2.0"] },
+        "leg_b_l_a": { "rotation": [0, 0, "math.cos(query.life_time * 100 + 90) * 2.0"] },
+        "leg_b_r_a": { "rotation": [0, 0, "math.cos(query.life_time * 100 + 90) * 2.0"] },
+        "abdomen": { "rotation": [0, 0, "math.cos(query.life_time * 70) * 2.0"] }
+      }
+    },
+    "animation.giantspider.black_widow.leap": {
+      "loop": true,
+      "bones": {
+        "leg_f_l_a": { "rotation": [-30, 0, 35] },
+        "leg_f_r_a": { "rotation": [-30, 0, -35] },
+        "leg_m1_l_a": { "rotation": [-25, 0, 28] },
+        "leg_m1_r_a": { "rotation": [-25, 0, -28] },
+        "leg_m2_l_a": { "rotation": [-18, 0, 28] },
+        "leg_m2_r_a": { "rotation": [-18, 0, -28] },
+        "leg_b_l_a": { "rotation": [25, 0, 22] },
+        "leg_b_r_a": { "rotation": [25, 0, -22] },
+        "abdomen": { "rotation": [-10, 0, 0] }
+      }
+    }
+  },
+  "animation_controllers": {
+    "controller.animation.giantspider.black_widow": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": ["idle"],
+          "transitions": [
+            { "walk": "query.is_moving" },
+            { "leap": "query.is_jumping" }
+          ],
+          "blend_transition": 0.2
+        },
+        "walk": {
+          "animations": ["walk"],
+          "transitions": [
+            { "idle": "!query.is_moving && !query.is_jumping" },
+            { "leap": "query.is_jumping" }
+          ],
+          "blend_transition": 0.15
+        },
+        "leap": {
+          "animations": ["leap"],
+          "transitions": [
+            { "idle": "!query.is_jumping" }
+          ],
+          "blend_transition": 0.15
+        }
+      }
+    }
+  }
+}

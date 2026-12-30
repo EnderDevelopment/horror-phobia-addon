@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Giant Realistic Spiders RP",
+    "description": "Models, animations and client definitions for the three giant realistic spiders.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    }
+  ]
+}

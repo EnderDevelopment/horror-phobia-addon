@@ -1,0 +1,8 @@
+{
+  "entity.giantspider:giant_yellow_orb_weaver.name": "Giant Yellow Orb-Weaver",
+  "entity.giantspider:giant_black_widow.name": "Giant Black Widow",
+  "entity.giantspider:giant_wolf_spider.name": "Giant Wolf Spider",
+  "item.spawn_egg.entity.giantspider:giant_yellow_orb_weaver.name": "Giant Yellow Orb-Weaver Spawn Egg",
+  "item.spawn_egg.entity.giantspider:giant_black_widow.name": "Giant Black Widow Spawn Egg",
+  "item.spawn_egg.entity.giantspider:giant_wolf_spider.name": "Giant Wolf Spider Spawn Egg"
+}

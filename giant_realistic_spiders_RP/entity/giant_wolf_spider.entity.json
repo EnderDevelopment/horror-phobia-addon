@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "giantspider:giant_wolf_spider",
+      "materials": {
+        "default": "spider"
+      },
+      "textures": {
+        "default": "textures/entity/giantspider/wolf_spider"
+      },
+      "geometry": {
+        "default": "geometry.giantspider.wolf_spider"
+      },
+      "animations": {
+        "walk": "animation.giantspider.wolf_spider.walk",
+        "idle": "animation.giantspider.wolf_spider.idle",
+        "leap": "animation.giantspider.wolf_spider.leap",
+        "controller": "controller.animation.giantspider.wolf_spider"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#4a3728",
+        "overlay_color": "#1c130b"
+      }
+    }
+  }
+}

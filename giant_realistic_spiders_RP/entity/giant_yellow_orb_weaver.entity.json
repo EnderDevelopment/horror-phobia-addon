@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "giantspider:giant_yellow_orb_weaver",
+      "materials": {
+        "default": "spider"
+      },
+      "textures": {
+        "default": "textures/entity/giantspider/orb_weaver"
+      },
+      "geometry": {
+        "default": "geometry.giantspider.orb_weaver"
+      },
+      "animations": {
+        "walk": "animation.giantspider.orb_weaver.walk",
+        "idle": "animation.giantspider.orb_weaver.idle",
+        "leap": "animation.giantspider.orb_weaver.leap",
+        "controller": "controller.animation.giantspider.orb_weaver"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#d9b40a",
+        "overlay_color": "#2b1f0a"
+      }
+    }
+  }
+}
